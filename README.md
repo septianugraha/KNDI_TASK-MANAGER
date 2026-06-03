@@ -19,3 +19,8 @@ sail artisan migrate
 sail artisan db:seed
 sail npm run dev
 ```
+
+## unit test
+```bash
+sail test --coverage
+```
